@@ -78,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0275-h-index-ii](https://github.com/devansh1012007/leet-code/tree/master/0275-h-index-ii) |
 | [0283-move-zeroes](https://github.com/devansh1012007/leet-code/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/devansh1012007/leet-code/tree/master/0287-find-the-duplicate-number) |
+| [0327-count-of-range-sum](https://github.com/devansh1012007/leet-code/tree/master/0327-count-of-range-sum) |
 | [0654-maximum-binary-tree](https://github.com/devansh1012007/leet-code/tree/master/0654-maximum-binary-tree) |
 | [0729-my-calendar-i](https://github.com/devansh1012007/leet-code/tree/master/0729-my-calendar-i) |
 | [0889-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/devansh1012007/leet-code/tree/master/0889-construct-binary-tree-from-preorder-and-postorder-traversal) |
@@ -106,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/devansh1012007/leet-code/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/devansh1012007/leet-code/tree/master/0215-kth-largest-element-in-an-array) |
 | [0240-search-a-2d-matrix-ii](https://github.com/devansh1012007/leet-code/tree/master/0240-search-a-2d-matrix-ii) |
+| [0327-count-of-range-sum](https://github.com/devansh1012007/leet-code/tree/master/0327-count-of-range-sum) |
 | [0654-maximum-binary-tree](https://github.com/devansh1012007/leet-code/tree/master/0654-maximum-binary-tree) |
 | [0889-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/devansh1012007/leet-code/tree/master/0889-construct-binary-tree-from-preorder-and-postorder-traversal) |
 ## Tree
@@ -174,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0275-h-index-ii](https://github.com/devansh1012007/leet-code/tree/master/0275-h-index-ii) |
 | [0278-first-bad-version](https://github.com/devansh1012007/leet-code/tree/master/0278-first-bad-version) |
 | [0287-find-the-duplicate-number](https://github.com/devansh1012007/leet-code/tree/master/0287-find-the-duplicate-number) |
+| [0327-count-of-range-sum](https://github.com/devansh1012007/leet-code/tree/master/0327-count-of-range-sum) |
 | [0374-guess-number-higher-or-lower](https://github.com/devansh1012007/leet-code/tree/master/0374-guess-number-higher-or-lower) |
 | [0400-nth-digit](https://github.com/devansh1012007/leet-code/tree/master/0400-nth-digit) |
 | [0729-my-calendar-i](https://github.com/devansh1012007/leet-code/tree/master/0729-my-calendar-i) |
@@ -265,10 +268,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Segment Tree
 |  |
 | ------- |
+| [0327-count-of-range-sum](https://github.com/devansh1012007/leet-code/tree/master/0327-count-of-range-sum) |
 | [0729-my-calendar-i](https://github.com/devansh1012007/leet-code/tree/master/0729-my-calendar-i) |
 ## Ordered Set
 |  |
 | ------- |
+| [0327-count-of-range-sum](https://github.com/devansh1012007/leet-code/tree/master/0327-count-of-range-sum) |
 | [0729-my-calendar-i](https://github.com/devansh1012007/leet-code/tree/master/0729-my-calendar-i) |
 ## Sliding Window
 |  |
@@ -293,6 +298,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0148-sort-list](https://github.com/devansh1012007/leet-code/tree/master/0148-sort-list) |
+| [0327-count-of-range-sum](https://github.com/devansh1012007/leet-code/tree/master/0327-count-of-range-sum) |
 ## Simulation
 |  |
 | ------- |
@@ -338,4 +344,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/devansh1012007/leet-code/tree/master/0075-sort-colors) |
+## Binary Indexed Tree
+|  |
+| ------- |
+| [0327-count-of-range-sum](https://github.com/devansh1012007/leet-code/tree/master/0327-count-of-range-sum) |
+## Treap
+|  |
+| ------- |
+| [0327-count-of-range-sum](https://github.com/devansh1012007/leet-code/tree/master/0327-count-of-range-sum) |
 <!---LeetCode Topics End-->
